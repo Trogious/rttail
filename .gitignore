@@ -1,2 +1,4 @@
 *.key
 *.pem
+__pycache__/
+latest.txt*
